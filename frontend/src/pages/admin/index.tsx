@@ -167,7 +167,7 @@ const AdminPage: NextPage<{ token: string }> = ({ token }) => {
             </div>
             <div className={styles.formGroup}>
               <label>Update JSON</label>
-              <textarea rows={6} value={articleUpdate} onChange={e => setArticleUpdate(e.target.value)} placeholder='{"title":"New Title","claim":"Updated Claim"}' />
+              <textarea rows={6} value={articleUpdate} onChange={e => setArticleUpdate(e.target.value)} placeholder='{\"title\":\"New Title\",\"claim\":\"Updated Claim\"}' />
             </div>
             <button className={styles.primaryButton} onClick={patchArticle}>Update Article</button>
           </div>

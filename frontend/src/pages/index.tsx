@@ -10,7 +10,7 @@ export default function Home() {
 export const getServerSideProps: GetServerSideProps = async () => {
   return {
     redirect: {
-      destination: '/auth/login',
+       destination: '/auth/login',
       permanent: false,
     },
   };
